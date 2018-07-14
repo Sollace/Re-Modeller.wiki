@@ -98,11 +98,14 @@ Every component supports their own transformations, represented as an array of t
 
 All of these values are relative to the model's initial position as defined in the model's code and viewable in the `.model` file, so typically if you want to, say, move the left gauntlet 1 block higher than its default position, you would specify an offset as such:
 
+
 ```
       "offset": [ 0, -1, 0 ]
 ```
 
+
 You can also turn it slighty to face the side by specify a rotation of 90 degress around the y-axes:
+
 
 ```
      "rotate": [ 0, 90, 0 ]
@@ -112,15 +115,19 @@ Finally, scaling is the most tricky one. Remember when I said these values are a
 
 To double the size of a model in all directions, you have to _add 1_ to all of its components. So the result looks like this:
 
+
 ```
      "scale": [ 1, 1, 1 ]
 ```
 
+
 Likewise you can half its size by specifying a `-0.5` on all components.
+
 
 ```
      "scale": [ -0.5, -0.5, -0.5 ]
 ```
+
 
 # More complicated transforms
 
@@ -213,12 +220,15 @@ Even better yet, clones are _exempt_ from the transformations of their parent! M
 
 That can be fixed! Kind of. You can't get an exact perfect mimicing of the pony's head, but you can get pretty close using the `lookmatrix` option!
 
+
 ```
 "lookmatrix": [
     [0, 0, 0, 0],
     [0, 0, 0, 0],
     [0, 0, 0, 0]
 ]
+```
+
 
 The look matrix seems really complicated to say the least, but it's actually really simple once you've gotten the hang of it. The matrix is a grid of 4x3 numbers, one row for each coordinate component.
 
@@ -231,11 +241,14 @@ The columns represent 4 parameters:
 
 Using these together you can apply rotations to your component proportional to the head rotations given to its owning model. The formula used to calculate the final rotation looks like this:
 
+
 ```
 rotation = (headRotation * baselineFactor) + clamp(headRotation * overheadFactor, minimum, maximum)
 ```
 
+
 To make sure your component properly rotates to match the head's angle, and sits between the correct ranges, you first have to _subtract_ the angle of the head that's already being used! Then you would use the remaining three parameters to reapply the rotation as desired.
+
 
 ```
 "lookmatrix": [
@@ -244,6 +257,7 @@ To make sure your component properly rotates to match the head's angle, and sits
     [0, 0, 0, 0]
 ]
 ```
+
 
 This matrix will clamp the heads x rotation to angles between -45 degrees and 13 degrees but leave the other components unchanged. This seems to be a reasonable approximation to the pony's head, though not exactly perfect.
 
