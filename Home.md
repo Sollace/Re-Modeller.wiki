@@ -5,7 +5,9 @@ Re:Modeller is a mode designed to make converting armour models added by other m
 
 It features full customisability that allows mod creators, resourcepack creators, or modpack maintainers to author or include custom conversion scripts with their resourcepacks.
 
+## Installation
 
+See our [Getting Started](https://github.com/Sollace/Re-Modeller/wiki/Getting-Started) or instructions on how to install this mod.
 
 
 # Supported/Supporting mods and resourcepacks
