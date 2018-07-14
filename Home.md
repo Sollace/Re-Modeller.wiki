@@ -14,4 +14,4 @@ See our [Getting Started](https://github.com/Sollace/Re-Modeller/wiki/Getting-St
 
 The mod already includes a conversion script for the Thaumcraft Fortress armour to serve as an example to aspiring creators. It can be found inside the litemod under the `assets/thaumcraft/modelrewrites` folder inside the Re:Modeller litemod, of [on this repo!](https://github.com/Sollace/Re-Modeller/tree/master/resources/assets/thaumcraft/modelrewrites)
 
-For a full list of supporting resourcepacks and models, or a guide to creating your own, see our [our resourcepacks page](/resourcepacks)
+For a full list of supporting resourcepacks and models, or a guide to creating your own, see our [our resourcepacks page](https://github.com/Sollace/Re-Modeller/wiki/Supported-Mods---Resourcepacks)
