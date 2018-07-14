@@ -1,4 +1,4 @@
-# Welcome to the Re-Modeller wiki!
+# Welcome to the Re:Modeller wiki!
 
 Re:Modeller is a mode designed to make converting armour models added by other mods (see Thaumcraft) into pony armour to fit player models added by the [Mine Little Pony](https://github.com/MineLittlePony/MineLittlePony) Minecraft mod.
 
