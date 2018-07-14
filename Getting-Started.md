@@ -20,6 +20,6 @@ Start the game and a very simple configuration file for the mod will be created 
 }
 ```
 
-If you're not concerned about creating models, you don't have to be concerned about this option. You're done! Go [go grab some resourcepacks](/resourcepacks) and have fun playing as an armoured pony!
+If you're not concerned about creating models, you don't have to be concerned about this option. You're done! Go [go grab some resourcepacks](https://github.com/Sollace/Re-Modeller/wiki/Supported-Mods---Resourcepacks) and have fun playing as an armoured pony!
 
 If you _do_ want to create some models, however, set the debug flag to true and see our [guide on creating models](/infoforcreators) for more information!
