@@ -275,7 +275,7 @@ The path to place it at is `assets/<some domain>/modelrewrites`
 
 The domain can be anything, just as long as you have the same folder. Typically, you'd want to use the name of the mod you're supporting, or the domain they suggest you use for resourcepack.
 
-You will also want to create a `modelrewrites.txt` file in the same location. The format here is pretty simillar to the adding languages in vanilla minecraft. Simply place the classname from your json file on each line for the game to know which ones to load.
+You will also want to create a `modelrewriters.txt` file in the same location. The format here is pretty simillar to the adding languages in vanilla minecraft. Simply place the classname from your json file on each line for the game to know which ones to load.
 
 The exact format, as an example, can be found [here on the repo](https://github.com/Sollace/Re-Modeller/tree/master/resources/assets/thaumcraft/modelrewrites).
 
