@@ -279,7 +279,7 @@ You will also want to create a `modelrewrites.txt` file in the same location. Th
 
 The exact format, as an example, can be found [here on the repo](https://github.com/Sollace/Re-Modeller/tree/master/resources/assets/thaumcraft/modelrewrites).
 
-For convenience, here is the entirety (as of writing) of the modelrewrites.txt included in this mode:
+For convenience, here is the entirety (as of writing) of the modelrewriters.txt included in this mode:
 
 ```
 thaumcraft.client.renderers.models.gear.ModelFortressArmor
